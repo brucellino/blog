@@ -1,4 +1,4 @@
 [tools]
 prek = "latest"
-ruby = "3.4.13"
+ruby = "4.0.10"
 "pipx:semgrep" = "1.187.0"
