@@ -13,6 +13,8 @@ jobs:
         with:
           install: true
           experimental: true
+      - name: Insall dependencies
+        run: mise exec -- bundle install
       - name: Attempt build
         run: mise exec -- bundle exec jeyll build
 
