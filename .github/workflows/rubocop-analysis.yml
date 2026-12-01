@@ -16,7 +16,7 @@ jobs:
       - name: Insall dependencies
         run: mise exec -- bundle install
       - name: Attempt build
-        run: mise exec -- bundle exec jeyll build
+        run: mise exec -- bundle exec jekyll build
 
       - name: Scan code
         run: |
