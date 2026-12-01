@@ -13,6 +13,8 @@ jobs:
         with:
           install: true
           experimental: true
+      - name: Attempt build
+        run: mise exec -- bundle exec jeyll build
 
       - name: Scan code
         run: |
